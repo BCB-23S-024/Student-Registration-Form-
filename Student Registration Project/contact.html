@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact Us</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Contact Us</h1>
+  <nav>
+    <a href="Home.html">Home</a>
+    <a href="register.html">Register</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<section class="container">
+  <h2>Get in Touch</h2>
+  <p>Email: info@university.com</p>
+  <p>Phone: +92-300-1234567</p>
+  <form>
+    <label>Your Message</label>
+    <textarea rows="4"></textarea>
+    <button type="submit">Send</button>
+  </form>
+</section>
+
+<footer>
+  <p>&copy; 2026 University Student Portal</p>
+</footer>
+</body>
+</html>
+
+<script>
+  document.querySelector("form").addEventListener("submit", function(event) {
+    event.preventDefault();
+    alert("Thank you for your message! We will contact you soon.");
+  });
+</script>

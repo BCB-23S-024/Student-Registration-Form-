@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Registration Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Student Registration</h1>
+  <nav>
+    <a href="Home.html">Home</a>
+    <a href="register.html">Register</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<section class="container">
+  <h2>Fill Your Details</h2>
+  <form style="display: flex ; flex-direction: column;">
+    <label>Student Name</label>
+    <input style="height: 30px;" type="text" required> <br>
+
+    <label>Father Name</label>
+    <input style="height: 30px;" type="text" required> <br>
+
+    <label>Email</label>
+    <input style="height: 30px;" type="email" required> <br>
+
+    <label>Phone Number</label>
+    <input style="height: 30px;" type="tel" required> <br>
+
+    <label>Gender</label>
+    <input type="radio" name="gender"> Male
+    <input type="radio" name="gender"> Female <br>
+
+    <label>Date of Birth</label>
+    <input style="height: 30px;" type="date" required><br>
+
+    <label>Department</label>
+    <select style="height: 40px;">
+      <option>Computer Science</option>
+      <option>Software Engineering</option>
+      <option>Cyber Security</option>
+      <option>AI</option>
+    </select> <br>
+
+    <label >Semester</label>
+    <select style="height: 40px;">
+      <option>1st</option>
+      <option>2nd</option>
+      <option>3rd</option>
+      <option>4th</option>
+      <option>5th</option>
+      <option>6th</option>
+      <option>7th</option>
+      <option>8th</option>
+    </select> <br>
+
+    <label>Address</label> <br>
+    <textarea rows="4"></textarea> <br>
+
+    <button type="submit">Register</button>
+    <button type="reset">Reset</button>
+  </form>
+</section>
+
+<footer>
+  <p>&copy; 2026 University Student Portal</p>
+</footer>
+</body>
+</html>
+
+<script>
+  function validateForm(event) {
+    event.preventDefault(); // stop default submission
+
+    let name = document.querySelector("input[type='text']").value;
+    let email = document.querySelector("input[type='email']").value;
+    let phone = document.querySelector("input[type='tel']").value;
+
+    if (name === "" || email === "" || phone === "") {
+      alert("Please fill all required fields!");
+    } else {
+      alert("Registration successful!");
+    }
+  }
+
+  document.querySelector("form").addEventListener("submit", validateForm);
+</script>
